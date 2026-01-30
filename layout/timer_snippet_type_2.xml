@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:layout_constraintVertical_bias="0.5">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lay_day"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/lay_hours"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline_50_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.5" />
+
+        <com.application.zomato.eduikit.timerV2.FlipDigitView
+            android:id="@+id/days_text_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="2dp"
+            android:minWidth="33dp"
+            android:textColor="@color/color_white"
+            android:visibility="visible"
+            app:layout_constraintEnd_toStartOf="@id/guideline_50_1"
+            app:layout_constraintTop_toTopOf="parent"
+            app:textViewType="BOLD_700"
+            tools:text="0" />
+
+        <com.application.zomato.eduikit.timerV2.FlipDigitView
+            android:id="@+id/days_text_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:minWidth="33dp"
+            android:textColor="@color/color_white"
+            android:visibility="visible"
+            app:layout_constraintStart_toEndOf="@id/guideline_50_1"
+            app:layout_constraintTop_toTopOf="parent"
+            app:textViewType="BOLD_700"
+            tools:text="0" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/days_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:visibility="visible"
+            app:layout_constraintEnd_toEndOf="@id/days_text_2"
+            app:layout_constraintStart_toStartOf="@id/days_text_1"
+            app:layout_constraintTop_toBottomOf="@id/days_text_1"
+            tools:text="₹440.00" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lay_hours"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/lay_mins"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@+id/lay_day"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline_50_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.5" />
+
+        <com.application.zomato.eduikit.timerV2.FlipDigitView
+            android:id="@+id/hours_text_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="2dp"
+            android:minWidth="33dp"
+            android:textColor="@color/color_white"
+            android:visibility="visible"
+            app:layout_constraintEnd_toStartOf="@id/guideline_50_2"
+            app:layout_constraintTop_toTopOf="parent"
+            app:textViewType="BOLD_700"
+            tools:text="0" />
+
+        <com.application.zomato.eduikit.timerV2.FlipDigitView
+            android:id="@+id/hours_text_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:minWidth="33dp"
+            android:textColor="@color/color_white"
+            android:visibility="visible"
+            app:layout_constraintStart_toEndOf="@id/guideline_50_2"
+            app:layout_constraintTop_toTopOf="parent"
+            app:textViewType="BOLD_700"
+            tools:text="0" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/hours_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:visibility="visible"
+            app:layout_constraintEnd_toEndOf="@id/hours_text_2"
+            app:layout_constraintStart_toStartOf="@id/hours_text_1"
+            app:layout_constraintTop_toBottomOf="@id/hours_text_1"
+            tools:text="₹440.00" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lay_mins"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/lay_seconds"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@+id/lay_hours"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline_50_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.5" />
+
+        <com.application.zomato.eduikit.timerV2.FlipDigitView
+            android:id="@+id/mins_text_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="2dp"
+            android:minWidth="33dp"
+            android:textColor="@color/color_white"
+            android:visibility="visible"
+            app:layout_constraintEnd_toStartOf="@id/guideline_50_3"
+            app:layout_constraintTop_toTopOf="parent"
+            app:textViewType="BOLD_700"
+            tools:text="0" />
+
+        <com.application.zomato.eduikit.timerV2.FlipDigitView
+            android:id="@+id/mins_text_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:minWidth="33dp"
+            android:textColor="@color/color_white"
+            android:visibility="visible"
+            app:layout_constraintStart_toEndOf="@id/guideline_50_3"
+            app:layout_constraintTop_toTopOf="parent"
+            app:textViewType="BOLD_700"
+            tools:text="0" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/mins_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:visibility="visible"
+            app:layout_constraintEnd_toEndOf="@id/mins_text_2"
+            app:layout_constraintStart_toStartOf="@id/mins_text_1"
+            app:layout_constraintTop_toBottomOf="@id/mins_text_1"
+            tools:text="₹440.00" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lay_seconds"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@+id/lay_mins"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline_50_4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.5" />
+
+        <com.application.zomato.eduikit.timerV2.FlipDigitView
+            android:id="@+id/seconds_text_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="2dp"
+            android:minWidth="33dp"
+            android:textColor="@color/color_white"
+            android:visibility="visible"
+            app:layout_constraintEnd_toStartOf="@id/guideline_50_4"
+            app:layout_constraintTop_toTopOf="parent"
+            app:textViewType="BOLD_700"
+            tools:text="0" />
+
+        <com.application.zomato.eduikit.timerV2.FlipDigitView
+            android:id="@+id/seconds_text_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:minWidth="33dp"
+            android:textColor="@color/color_white"
+            android:visibility="visible"
+            app:layout_constraintStart_toEndOf="@id/guideline_50_4"
+            app:layout_constraintTop_toTopOf="parent"
+            app:textViewType="BOLD_700"
+            tools:text="0" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/seconds_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:visibility="visible"
+            app:layout_constraintEnd_toEndOf="@id/seconds_text_2"
+            app:layout_constraintStart_toStartOf="@id/seconds_text_1"
+            app:layout_constraintTop_toBottomOf="@id/seconds_text_1"
+            tools:text="₹440.00" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical">
+
+    <LinearLayout
+        android:id="@+id/left_container"
+        android:layout_width="@dimen/sushi_spacing_femto"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center_vertical|end">
+
+        <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+            android:id="@+id/left_container_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            tools:layout_height="@dimen/size50"
+            tools:layout_width="@dimen/size50"
+            tools:visibility="visible" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dimen_10"
+            android:orientation="vertical">
+
+            <com.zomato.ui.atomiclib.atom.ZButton
+                android:id="@+id/left_container_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                tools:text="Left Button"
+                tools:visibility="visible" />
+
+            <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+                android:id="@+id/left_container_subtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                tools:text="Left subtitle"
+                tools:visibility="visible" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+        android:id="@+id/separator_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/sushi_spacing_extra"
+        android:visibility="gone"
+        tools:layout_height="20dp"
+        tools:layout_width="20dp"
+        tools:visibility="visible" />
+
+    <LinearLayout
+        android:id="@+id/right_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        tools:visibility="visible">
+
+        <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+            android:id="@+id/right_container_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            tools:layout_height="50dp"
+            tools:layout_width="50dp"
+            android:layout_marginEnd="@dimen/dimen_10"
+            tools:visibility="visible" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.zomato.ui.atomiclib.atom.ZButton
+                android:id="@+id/right_container_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                tools:text="Right Button"
+                tools:visibility="visible" />
+
+            <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+                android:id="@+id/right_container_subtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                tools:text="Right subtitle"
+                tools:visibility="visible" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

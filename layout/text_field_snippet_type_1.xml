@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.zomato.android.zcommons.legacyViews.editText.ZTextInputEditText
+        android:id="@+id/text_input_field"
+        android:layout_width="match_parent"
+        style="@style/EdTextInputEditTextStyle"
+        android:padding="@dimen/sushi_spacing_macro"
+        android:layout_height="@dimen/size_100" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/error_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sushi_spacing_mini"
+        tools:text="More than 10 chars"
+        android:visibility="visible" />
+
+</LinearLayout>

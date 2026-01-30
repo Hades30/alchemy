@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/topContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?color.surface.secondary"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/dimen_16"
+        android:paddingVertical="@dimen/size_8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+            android:id="@+id/topLeftImage"
+            android:layout_width="@dimen/size24"
+            android:layout_height="@dimen/size24"
+            android:layout_gravity="center_vertical" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/topTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="@dimen/size_8"
+            android:layout_weight="1" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticIconView
+            android:id="@+id/topRightIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical" />
+    </LinearLayout>
+
+    <com.application.zomato.eduikit.custom.timerProgress.TimerProgressView
+        android:id="@+id/progressView"
+        android:layout_width="match_parent"
+        android:visibility="visible"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/dimen_16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/topContainer"
+        tools:layout_height="@dimen/dimen_56" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

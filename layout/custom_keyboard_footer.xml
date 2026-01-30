@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@+id/footer_buttons"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:background="?attr/color.background.secondary"
+    android:orientation="horizontal"
+    android:visibility="gone"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <com.zomato.ui.atomiclib.atom.ZButton
+        android:id="@+id/left_footer_button"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/size_12"
+        android:layout_marginVertical="@dimen/size_12"
+        android:layout_weight="1"
+        android:gravity="center" />
+
+    <com.zomato.ui.atomiclib.atom.ZButton
+        android:id="@+id/right_footer_button"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="@dimen/size_12"
+        android:layout_marginEnd="@dimen/size_12"
+        android:layout_weight="1"
+        android:gravity="center" />
+
+</LinearLayout>

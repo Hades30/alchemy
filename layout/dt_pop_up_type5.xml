@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_marginHorizontal="@dimen/size_48"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:id="@+id/root_container"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/dimen_16">
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/subtitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_10"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/title" />
+
+
+        <com.zomato.android.zcommons.legacyViews.editText.ZTextInputEditText
+            android:id="@+id/textField"
+            android:layout_marginTop="@dimen/size_8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/subtitle" />
+
+        <View
+            android:layout_width="match_parent"
+            app:layout_constraintTop_toBottomOf="@id/textField"
+            android:id="@+id/separator"
+            android:layout_marginTop="@dimen/size_8"
+            android:layout_height="1dp"
+            android:background="?attr/color.border.subtle"/>
+
+
+        <com.zomato.ui.atomiclib.atom.ZButton
+            android:id="@+id/left_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_16"
+            app:layout_constraintEnd_toStartOf="@id/centerseparator"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/separator" />
+
+        <View
+            android:layout_width="@dimen/elevation_1dp"
+            android:id="@+id/centerseparator"
+            android:layout_marginTop="@dimen/dimen_16"
+            app:layout_constraintTop_toBottomOf="@id/separator"
+            app:layout_constraintStart_toEndOf="@id/left_button"
+            app:layout_constraintEnd_toStartOf="@id/right_button"
+            android:layout_height="@dimen/dimen_18"
+            android:background="?attr/color.border.subtle"/>
+
+        <com.zomato.ui.atomiclib.atom.ZButton
+            android:id="@+id/right_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/size_12"
+            android:layout_marginTop="@dimen/dimen_16"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toEndOf="@id/centerseparator"
+            app:layout_constraintTop_toBottomOf="@id/separator" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

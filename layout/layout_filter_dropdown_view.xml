@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/sushi_spacing_extra"
+    android:paddingVertical="@dimen/sushi_spacing_base"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/dimen_4"
+        android:gravity="start"
+        android:layout_weight="1"
+        tools:text="hello" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticIconView
+        android:id="@+id/icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        tools:text="X" />
+
+</merge>

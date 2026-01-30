@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dimen_16"
+        android:layout_marginEnd="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/size_32"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:id="@+id/headerText"/>
+
+
+    <com.application.zomato.eduikit.custom.SingleSnippetLayout
+        android:layout_width="match_parent"
+        android:id="@+id/singleSnippetLayout"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/size24"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerText"/>
+
+
+    <com.zomato.ui.atomiclib.atom.ZButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/footerBtn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/singleSnippetLayout"
+        android:layout_marginTop="@dimen/dimen_16"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

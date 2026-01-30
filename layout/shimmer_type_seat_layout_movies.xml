@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="@dimen/dimen_16"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.zomato.ui.atomiclib.atom.ZIconFontTextView
+            android:id="@+id/leftIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/dimen_12"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:gravity="center_vertical"
+            android:padding="@dimen/size_6"
+            android:text="@string/icon_back"
+            android:textSize="@dimen/sushi_textsize_400"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="IC" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="@dimen/size_200"
+            android:layout_height="@dimen/size22"
+            android:layout_marginStart="@dimen/dimen_16"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/leftIcon"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/shimmerSubtitle"
+        android:layout_width="@dimen/size_48"
+        android:layout_height="@dimen/size22"
+        android:layout_marginStart="@dimen/dimen_16"
+        app:layout_constraintBottom_toBottomOf="@id/shimmerSubtitle2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/shimmerSubtitle2" />
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/shimmerSubtitle2"
+        android:layout_width="@dimen/size_100"
+        android:layout_height="@dimen/size_52"
+        android:layout_marginStart="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/size_8"
+        app:layout_constraintStart_toEndOf="@id/shimmerSubtitle"
+        app:layout_constraintTop_toBottomOf="@id/header" />
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/shimmerSubtitle3"
+        android:layout_width="@dimen/size_100"
+        android:layout_height="@dimen/size_52"
+        android:layout_marginStart="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/size_8"
+        app:layout_constraintStart_toEndOf="@id/shimmerSubtitle2"
+        app:layout_constraintTop_toBottomOf="@id/header" />
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/shimmerSubtitle4"
+        android:layout_width="@dimen/size_100"
+        android:layout_height="@dimen/size_52"
+        android:layout_marginStart="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/size_8"
+        app:layout_constraintStart_toEndOf="@id/shimmerSubtitle3"
+        app:layout_constraintTop_toBottomOf="@id/header" />
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/shimmerSubtitle5"
+        android:layout_width="@dimen/size_100"
+        android:layout_height="@dimen/size_52"
+        android:layout_marginStart="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/size_8"
+        app:layout_constraintStart_toEndOf="@id/shimmerSubtitle4"
+        app:layout_constraintTop_toBottomOf="@id/header" />
+
+    <ProgressBar
+        android:id="@+id/progress"
+        android:layout_width="@dimen/size28"
+        android:layout_height="@dimen/size28"
+        android:layout_marginTop="@dimen/size_200"
+        android:indeterminate="true"
+        android:indeterminateTint="?attr/color.text.primary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/shimmerSubtitle2" />
+
+    <com.zomato.ui.atomiclib.atom.ZTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/size_6"
+        android:text="Loading your seats"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/progress" />
+</androidx.constraintlayout.widget.ConstraintLayout>

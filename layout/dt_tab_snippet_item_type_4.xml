@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <View
+        android:id="@+id/indicator"
+        android:layout_width="0dp"
+        android:layout_height="2dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/barrier_end"
+        app:layout_constraintStart_toStartOf="@id/barrier_start" />
+
+    <com.application.zomato.eduikit.custom.EdLottieImageView
+        android:id="@+id/top_lottie_image"
+        android:layout_width="@dimen/size24"
+        android:layout_height="@dimen/size24"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_height="24dp"
+        tools:layout_width="24dp" />
+
+    <com.application.zomato.eduikit.custom.EdLottieImageView
+        android:id="@+id/bottom_lottie_image"
+        android:layout_width="@dimen/size_52"
+        android:layout_height="@dimen/dimen_11"
+        android:layout_marginTop="@dimen/sushi_spacing_base"
+        android:layout_marginBottom="12dp"
+        android:layout_marginHorizontal="@dimen/sushi_spacing_micro"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_lottie_image"
+        app:layout_goneMarginTop="@dimen/dimen_0" />
+
+
+    <com.zomato.ui.atomiclib.atom.ZTextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sushi_spacing_base"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingHorizontal="@dimen/sushi_spacing_micro"
+        android:paddingBottom="@dimen/dimen_12"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_lottie_image"
+        app:layout_goneMarginTop="@dimen/dimen_0"
+        tools:text="title"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/barrier_start"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="start"
+        app:constraint_referenced_ids="bottom_lottie_image,title,top_lottie_image" />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/barrier_end"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="end"
+        app:constraint_referenced_ids="bottom_lottie_image,title,top_lottie_image" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

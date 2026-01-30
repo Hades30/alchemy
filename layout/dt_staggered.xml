@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.application.zomato.eduikit.videoutils.DTVideoRecyclerView
+        android:id="@+id/rv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_height="@dimen/size_400" />
+
+    <FrameLayout
+        android:id="@+id/indicator_track"
+        android:layout_width="@dimen/size_40"
+        android:layout_height="@dimen/sushi_spacing_macro"
+        android:layout_marginTop="@dimen/sushi_spacing_macro"
+        android:paddingHorizontal="@dimen/sushi_spacing_nano"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/rv">
+
+        <View
+            android:id="@+id/scroll_indicator"
+            android:layout_width="@dimen/dimen_10"
+            android:layout_height="@dimen/sushi_spacing_mini"
+            android:layout_gravity="center|start" />
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

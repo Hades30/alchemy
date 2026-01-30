@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/image"
+        android:layout_width="@dimen/size_72"
+        android:layout_height="@dimen/size_72"
+        app:cornerRadius="@dimen/size_100"
+        android:layout_marginTop="@dimen/dimen_16"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/title"
+        android:layout_width="@dimen/size_112"
+        android:layout_height="@dimen/dimen_16"
+        app:cornerRadius="@dimen/size_8"
+        android:layout_marginTop="@dimen/dimen_16"
+        android:layout_marginStart="@dimen/dimen_12"
+        app:layout_constraintStart_toEndOf="@id/image"
+        app:layout_constraintTop_toTopOf="@id/image"/>
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/subtitle"
+        android:layout_width="@dimen/size_80"
+        android:layout_height="@dimen/dimen_12"
+        app:cornerRadius="@dimen/size_8"
+        android:layout_marginTop="@dimen/dimen_12"
+        app:layout_constraintStart_toStartOf="@id/title"
+        app:layout_constraintTop_toBottomOf="@id/title"/>
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/title2"
+        android:layout_width="@dimen/size_170"
+        android:layout_height="@dimen/dimen_20"
+        app:cornerRadius="@dimen/size_8"
+        android:layout_marginTop="@dimen/size_32"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/image"/>
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/box1"
+        android:layout_width="@dimen/size_124"
+        android:layout_height="@dimen/size_116"
+        app:cornerRadius="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/size18"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title2"/>
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/box2"
+        android:layout_width="@dimen/size_124"
+        android:layout_height="@dimen/size_116"
+        app:cornerRadius="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/size18"
+        android:layout_marginStart="@dimen/dimen_12"
+        app:layout_constraintStart_toEndOf="@id/box1"
+        app:layout_constraintTop_toBottomOf="@id/title2"/>
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/box3"
+        android:layout_width="@dimen/size_124"
+        android:layout_height="@dimen/size_116"
+        app:cornerRadius="@dimen/dimen_16"
+        android:layout_marginStart="@dimen/dimen_12"
+        android:layout_marginTop="@dimen/size18"
+        app:layout_constraintStart_toEndOf="@id/box2"
+        app:layout_constraintTop_toBottomOf="@id/title2"/>
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/box4"
+        android:layout_width="@dimen/size_124"
+        android:layout_height="@dimen/size_116"
+        app:cornerRadius="@dimen/dimen_16"
+        android:layout_marginStart="@dimen/dimen_12"
+        android:layout_marginTop="@dimen/size18"
+        app:layout_constraintStart_toEndOf="@id/box3"
+        app:layout_constraintTop_toBottomOf="@id/title2"/>
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/title3"
+        android:layout_width="@dimen/size_170"
+        android:layout_height="@dimen/dimen_20"
+        app:cornerRadius="@dimen/size_8"
+        android:layout_marginTop="@dimen/size_30"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/box1"/>
+
+</merge>

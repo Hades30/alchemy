@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+        android:id="@+id/toggle_image"
+        android:layout_width="@dimen/size_32"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_height="@dimen/size_32"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.zomato.ui.atomiclib.animation.ZLottieAnimationView
+        android:id="@+id/lottie"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="@id/toggle_image"
+        app:layout_constraintEnd_toEndOf="@id/toggle_image"
+        app:layout_constraintStart_toStartOf="@id/toggle_image"
+        app:layout_constraintTop_toTopOf="@id/toggle_image" />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/endBarrier"
+        app:barrierDirection="end"
+        app:constraint_referenced_ids="lottie,toggle_image"/>
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/title"
+        android:layout_marginStart="@dimen/dimen_4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/endBarrier"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="title" />
+
+</merge>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/shimmerImageView"
+        android:layout_width="@dimen/size_54"
+        android:layout_height="@dimen/size_54"
+        app:cornerRadius="@dimen/size_8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/shimmerTitle"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/dimen_20"
+        android:layout_marginStart="@dimen/dimen_12"
+        app:cornerRadius="@dimen/dimen_4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/shimmerImageView"
+        app:layout_constraintTop_toTopOf="@id/shimmerImageView" />
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@id/shimmerSubtitle"
+        android:layout_width="@dimen/size_60"
+        android:layout_height="@dimen/size18"
+        android:layout_marginStart="@dimen/dimen_12"
+        android:layout_marginTop="@dimen/dimen_4"
+        app:cornerRadius="@dimen/dimen_4"
+        app:layout_constraintStart_toEndOf="@id/shimmerImageView"
+        app:layout_constraintTop_toBottomOf="@id/shimmerTitle" />
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@id/shimmerSubtitle2"
+        android:layout_width="@dimen/size_60"
+        android:layout_height="@dimen/size18"
+        android:layout_marginStart="@dimen/dimen_12"
+        android:layout_marginTop="@dimen/dimen_4"
+        app:cornerRadius="@dimen/dimen_4"
+        app:layout_constraintStart_toEndOf="@id/shimmerSubtitle"
+        app:layout_constraintTop_toBottomOf="@id/shimmerTitle" />
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@id/shimmerSubtitle3"
+        android:layout_width="@dimen/size_40"
+        android:layout_height="@dimen/size14"
+        android:layout_marginStart="@dimen/dimen_12"
+        android:layout_marginTop="@dimen/dimen_4"
+        app:cornerRadius="@dimen/dimen_4"
+        app:layout_constraintStart_toEndOf="@id/shimmerImageView"
+        app:layout_constraintTop_toBottomOf="@id/shimmerSubtitle2" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

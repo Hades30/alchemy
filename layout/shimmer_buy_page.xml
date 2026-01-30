@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color.background.primary">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/size_44"
+        android:background="@color/color.background.primary"
+        android:padding="@dimen/dimen_16"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <View
+            android:id="@+id/leftIcon"
+            android:layout_width="@dimen/size_36"
+            android:layout_height="@dimen/size_36"
+            android:background="@drawable/background_grey_circle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/title"
+            android:layout_width="@dimen/size_230"
+            android:layout_height="@dimen/size22"
+            android:layout_marginStart="@dimen/dimen_12"
+            app:layout_constraintBottom_toTopOf="@id/subtitle"
+            app:layout_constraintStart_toEndOf="@id/leftIcon"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/subtitle"
+            android:layout_width="@dimen/size_104"
+            android:layout_height="@dimen/dimen_16"
+            android:layout_marginStart="@dimen/dimen_12"
+            android:layout_marginTop="@dimen/dimen_4"
+            app:layout_constraintStart_toEndOf="@id/leftIcon"
+            app:layout_constraintTop_toBottomOf="@id/title"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <View
+            android:id="@+id/separator"
+            android:layout_width="@dimen/border_stroke_width"
+            android:layout_height="0dp"
+            android:layout_marginHorizontal="@dimen/dimen_12"
+            app:layout_constraintBottom_toBottomOf="@id/subtitle"
+            app:layout_constraintStart_toEndOf="@id/subtitle"
+            app:layout_constraintTop_toTopOf="@id/subtitle"
+            android:background="@color/color.background.secondary" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/subtitle2"
+            android:layout_width="@dimen/size_104"
+            android:layout_height="@dimen/dimen_16"
+            android:layout_marginStart="@dimen/dimen_12"
+            app:layout_constraintBottom_toBottomOf="@id/subtitle"
+            app:layout_constraintStart_toEndOf="@id/separator"
+            app:layout_constraintTop_toTopOf="@id/subtitle"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/title1"
+            android:layout_width="@dimen/size_160"
+            android:layout_height="@dimen/size22"
+            android:layout_marginTop="@dimen/size28"
+            app:layout_constraintBottom_toTopOf="@id/dateView"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/subtitle"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/dateView"
+            android:layout_width="@dimen/size22"
+            android:layout_height="@dimen/size_58"
+            android:layout_marginTop="@dimen/dimen_16"
+            app:layout_constraintBottom_toTopOf="@id/timeView1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/title1"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/dateView2"
+            android:layout_width="@dimen/size_48"
+            android:layout_height="@dimen/size_58"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_marginTop="@dimen/dimen_16"
+            app:layout_constraintStart_toEndOf="@id/dateView"
+            app:layout_constraintTop_toBottomOf="@id/title1"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/profileView1"
+            android:layout_width="@dimen/size14"
+            android:layout_height="@dimen/size18"
+            app:layout_constraintBottom_toTopOf="@id/profileView2"
+            app:layout_constraintStart_toStartOf="@id/profileView2"
+            app:layout_constraintEnd_toEndOf="@id/profileView2"
+            app:layout_constraintTop_toTopOf="@id/dateView2"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/profileView2"
+            android:layout_width="@dimen/size_32"
+            android:layout_height="@dimen/size14"
+            android:layout_marginStart="@dimen/dimen_20"
+            android:layout_marginTop="@dimen/dimen_4"
+            app:layout_constraintBottom_toBottomOf="@id/dateView2"
+            app:layout_constraintStart_toEndOf="@id/dateView2"
+            app:layout_constraintTop_toBottomOf="@id/profileView1"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <View
+            android:id="@+id/profileSeparator1"
+            android:layout_width="@dimen/border_stroke_width"
+            android:layout_height="@dimen/size_24"
+            android:layout_marginHorizontal="@dimen/dimen_14"
+            app:layout_constraintBottom_toBottomOf="@id/dateView2"
+            app:layout_constraintStart_toEndOf="@id/profileView2"
+            app:layout_constraintTop_toTopOf="@id/dateView2"
+            android:background="@color/color.background.secondary" />
+
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/profileView3"
+            android:layout_width="@dimen/size14"
+            android:layout_height="@dimen/size18"
+            app:layout_constraintBottom_toTopOf="@id/profileView4"
+            app:layout_constraintStart_toStartOf="@id/profileView4"
+            app:layout_constraintEnd_toEndOf="@id/profileView4"
+            app:layout_constraintTop_toTopOf="@id/dateView2"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/profileView4"
+            android:layout_width="@dimen/size_32"
+            android:layout_height="@dimen/size14"
+            android:layout_marginStart="@dimen/dimen_20"
+            android:layout_marginTop="@dimen/dimen_4"
+            app:layout_constraintBottom_toBottomOf="@id/dateView2"
+            app:layout_constraintStart_toEndOf="@id/profileSeparator1"
+            app:layout_constraintTop_toBottomOf="@id/profileView3"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <View
+            android:id="@+id/profileSeparator2"
+            android:layout_width="@dimen/border_stroke_width"
+            android:layout_height="@dimen/size_24"
+            android:layout_marginHorizontal="@dimen/dimen_14"
+            app:layout_constraintBottom_toBottomOf="@id/dateView2"
+            app:layout_constraintStart_toEndOf="@id/profileView4"
+            app:layout_constraintTop_toTopOf="@id/dateView2"
+            android:background="@color/color.background.secondary"  />
+
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/profileView5"
+            android:layout_width="@dimen/size14"
+            android:layout_height="@dimen/size18"
+            app:layout_constraintBottom_toTopOf="@id/profileView6"
+            app:layout_constraintStart_toStartOf="@id/profileView6"
+            app:layout_constraintEnd_toEndOf="@id/profileView6"
+            app:layout_constraintTop_toTopOf="@id/dateView2"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/profileView6"
+            android:layout_width="@dimen/size_32"
+            android:layout_height="@dimen/size14"
+            android:layout_marginStart="@dimen/dimen_20"
+            android:layout_marginTop="@dimen/dimen_4"
+            app:layout_constraintBottom_toBottomOf="@id/dateView2"
+            app:layout_constraintStart_toEndOf="@id/profileSeparator2"
+            app:layout_constraintTop_toBottomOf="@id/profileView5"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/dateView3"
+            android:layout_width="@dimen/size_48"
+            android:layout_height="@dimen/size_58"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_marginTop="@dimen/dimen_16"
+            app:layout_constraintStart_toEndOf="@id/profileView6"
+            app:layout_constraintTop_toBottomOf="@id/title1"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/profileView7"
+            android:layout_width="@dimen/size14"
+            android:layout_height="@dimen/size18"
+            app:layout_constraintBottom_toTopOf="@id/profileView8"
+            app:layout_constraintStart_toStartOf="@id/profileView8"
+            app:layout_constraintEnd_toEndOf="@id/profileView8"
+            app:layout_constraintTop_toTopOf="@id/dateView3"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/profileView8"
+            android:layout_width="@dimen/size_32"
+            android:layout_height="@dimen/size14"
+            android:layout_marginStart="@dimen/dimen_20"
+            android:layout_marginTop="@dimen/dimen_4"
+            app:layout_constraintBottom_toBottomOf="@id/dateView3"
+            app:layout_constraintStart_toEndOf="@id/dateView3"
+            app:layout_constraintTop_toBottomOf="@id/profileView7"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/title3"
+            android:layout_width="@dimen/size_160"
+            android:layout_height="@dimen/size22"
+            android:layout_marginTop="@dimen/dimen_16"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/dateView"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bottomContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/dimen_16"
+        android:background="@drawable/rounded_background"
+        android:padding="@dimen/dimen_16"
+        app:layout_constraintTop_toBottomOf="@id/header"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerTitle"
+            android:layout_width="@dimen/size_114"
+            android:layout_height="@dimen/size18"
+            app:layout_constraintBottom_toTopOf="@id/bottomContainerSubtitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerSubtitle"
+            android:layout_width="@dimen/size_64"
+            android:layout_height="@dimen/size18"
+            android:layout_marginTop="@dimen/size_8"
+            app:layout_constraintBottom_toTopOf="@id/bottomContainerDesc"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bottomContainerTitle"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerButton"
+            android:layout_width="@dimen/size_90"
+            android:layout_height="@dimen/size_32"
+            app:layout_constraintBottom_toBottomOf="@id/bottomContainerSubtitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/bottomContainerTitle"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerDesc"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_12"
+            android:layout_marginTop="@dimen/dimen_12"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bottomContainerSubtitle"
+            app:layout_constraintBottom_toTopOf="@id/bottomContainerInfo"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerInfo"
+            android:layout_width="@dimen/size_140"
+            android:layout_height="@dimen/dimen_12"
+            android:layout_marginTop="@dimen/size_8"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/separator1"
+            app:layout_constraintTop_toBottomOf="@id/bottomContainerDesc"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <View
+            android:id="@id/separator1"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/border_stroke_width"
+            android:layout_marginVertical="@dimen/dimen_16"
+            app:layout_constraintVertical_chainStyle="packed"
+            app:layout_constraintBottom_toTopOf="@id/bottomContainerTitle2"
+            app:layout_constraintTop_toBottomOf="@id/bottomContainerInfo"
+            android:background="@color/color.background.secondary"
+            />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerTitle2"
+            android:layout_width="@dimen/size_114"
+            android:layout_height="@dimen/size18"
+            app:layout_constraintBottom_toTopOf="@id/bottomContainerSubtitle2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/separator1"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerSubtitle2"
+            android:layout_width="@dimen/size_64"
+            android:layout_height="@dimen/size18"
+            android:layout_marginTop="@dimen/size_8"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/bottomContainerDesc2"
+            app:layout_constraintTop_toBottomOf="@id/bottomContainerTitle2"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerButton2"
+            android:layout_width="@dimen/size_90"
+            android:layout_height="@dimen/size_32"
+            app:layout_constraintBottom_toBottomOf="@id/bottomContainerSubtitle2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/bottomContainerTitle2"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerDesc2"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_12"
+            android:layout_marginTop="@dimen/dimen_12"
+            app:layout_constraintBottom_toTopOf="@id/bottomContainerInfo2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bottomContainerSubtitle2"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerInfo2"
+            android:layout_width="@dimen/size_140"
+            android:layout_height="@dimen/dimen_12"
+            android:layout_marginTop="@dimen/size_8"
+            app:layout_constraintBottom_toTopOf="@id/separator2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bottomContainerDesc2"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <View
+            android:id="@id/separator2"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/border_stroke_width"
+            android:layout_marginVertical="@dimen/dimen_16"
+            app:layout_constraintVertical_chainStyle="packed"
+            app:layout_constraintTop_toBottomOf="@id/bottomContainerInfo2"
+            app:layout_constraintBottom_toTopOf="@id/bottomContainerTitle3"
+            android:background="@color/color.background.secondary" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerTitle3"
+            android:layout_width="@dimen/size_114"
+            android:layout_height="@dimen/size18"
+            app:layout_constraintBottom_toTopOf="@id/bottomContainerSubtitle3"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/separator2"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerSubtitle3"
+            android:layout_width="@dimen/size_64"
+            android:layout_height="@dimen/size18"
+            android:layout_marginTop="@dimen/size_8"
+            app:layout_constraintBottom_toTopOf="@id/bottomContainerDesc3"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bottomContainerTitle3"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerButton3"
+            android:layout_width="@dimen/size_90"
+            android:layout_height="@dimen/size_32"
+            app:layout_constraintBottom_toBottomOf="@id/bottomContainerSubtitle3"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/bottomContainerTitle3"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerDesc3"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_12"
+            android:layout_marginTop="@dimen/dimen_12"
+            app:layout_constraintBottom_toTopOf="@id/bottomContainerInfo3"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bottomContainerSubtitle3"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:id="@+id/bottomContainerInfo3"
+            android:layout_width="@dimen/size_140"
+            android:layout_height="@dimen/dimen_12"
+            android:layout_marginTop="@dimen/size_8"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bottomContainerDesc3"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:background="@color/sushi_grey_600" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

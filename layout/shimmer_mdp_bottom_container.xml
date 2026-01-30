@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:id="@+id/shimmerTitle"
+        android:layout_width="@dimen/dimen_300"
+        android:layout_height="@dimen/size_27"
+        app:cornerRadius="@dimen/size_8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/size24"
+        android:orientation="horizontal">
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/size24"
+        android:orientation="horizontal">
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            android:background="@color/color_transparent"
+            tools:background="@color/sushi_grey_600" />
+
+    </LinearLayout>
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:layout_width="@dimen/dimen_300"
+        android:layout_height="@dimen/size_27"
+        android:layout_marginTop="@dimen/dimen_20"
+        app:cornerRadius="@dimen/size_8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/size24"
+        android:orientation="horizontal">
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/size24"
+        android:orientation="horizontal">
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            android:background="@color/color_transparent"
+            tools:background="@color/sushi_grey_600" />
+
+    </LinearLayout>
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:layout_width="@dimen/dimen_300"
+        android:layout_height="@dimen/size_27"
+        android:layout_marginTop="@dimen/dimen_20"
+        app:cornerRadius="@dimen/size_8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/size24"
+        android:orientation="horizontal">
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/size24"
+        android:orientation="horizontal">
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            android:background="@color/color_transparent"
+            tools:background="@color/sushi_grey_600" />
+
+    </LinearLayout>
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:layout_width="@dimen/dimen_300"
+        android:layout_height="@dimen/size_27"
+        android:layout_marginTop="@dimen/dimen_20"
+        app:cornerRadius="@dimen/size_8"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/size24"
+        android:orientation="horizontal">
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/size24"
+        android:orientation="horizontal">
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            tools:background="@color/sushi_grey_600" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="@dimen/size_52"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_weight="1"
+            android:background="@color/color_transparent"
+            tools:background="@color/sushi_grey_600" />
+
+    </LinearLayout>
+
+
+</LinearLayout>

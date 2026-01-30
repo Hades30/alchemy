@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/color_transparent"
+    android:minHeight="@dimen/size_60"
+    android:orientation="vertical"
+    android:padding="@dimen/sushi_spacing_base"
+    tools:viewBindingIgnore="false">
+
+    <com.zomato.ui.atomiclib.atom.ZTextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_gravity="center_vertical"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:textColor="@color/sushi_grey_800"
+        android:visibility="gone"
+        app:textViewType="SEMIBOLD_500"
+        tools:text="8:00am - 9:00am"
+        tools:visibility="visible" />
+
+    <com.zomato.ui.atomiclib.atom.ZTextView
+        android:id="@+id/subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginTop="@dimen/sushi_spacing_mini"
+        android:gravity="center"
+        android:textColor="@color/sushi_grey_600"
+        android:visibility="gone"
+        app:textViewType="MEDIUM_300"
+        tools:text="8:00am - 9:00am"
+        tools:visibility="visible" />
+
+</LinearLayout>

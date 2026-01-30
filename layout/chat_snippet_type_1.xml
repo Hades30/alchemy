@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_container"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+    <View
+        android:id="@+id/left_space"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/text_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/top_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center_vertical"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="@dimen/sushi_spacing_extra"
+            android:paddingVertical="@dimen/sushi_spacing_base">
+
+            <com.zomato.ui.atomiclib.atom.staticviews.StaticIconView
+                android:id="@+id/left_icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/sushi_spacing_mini"/>
+
+            <com.zomato.ui.atomiclib.atom.ZTextView
+                android:id="@+id/top_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                tools:text="lorem lorem lorem lorem lorem"
+                tools:textColor="@color/sushi_absolute_black"
+                tools:textViewType="MEDIUM_200"
+                tools:visibility="visible" />
+        </LinearLayout>
+
+        <com.zomato.ui.atomiclib.atom.ZTextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/sushi_spacing_extra"
+            android:paddingVertical="@dimen/sushi_spacing_base"
+            android:visibility="gone"
+            tools:text="lorem lorem lorem lorem lorem lorem lorem lorem lorem"
+            tools:textColor="@color/sushi_absolute_black"
+            tools:textViewType="MEDIUM_200"
+            tools:visibility="visible" />
+
+    </LinearLayout>
+
+    <ViewFlipper
+        android:id="@+id/title_shimmer_flipper"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/sushi_spacing_extra"
+        android:paddingVertical="@dimen/sushi_spacing_base"
+        android:visibility="gone" />
+
+    <View
+        android:id="@+id/right_space"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:visibility="gone" />
+
+</LinearLayout>

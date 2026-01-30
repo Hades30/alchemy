@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <View
+        android:id="@+id/etlPhoneBackground"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/etlPhone"
+        app:layout_constraintStart_toStartOf="@id/etlPhone"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <View
+        android:id="@+id/countryCodeBackground"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/ivDownArrow"
+        app:layout_constraintStart_toStartOf="@id/ivCountryFlag"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+        android:id="@+id/ivCountryFlag"
+        android:layout_width="36dp"
+        android:layout_height="@dimen/sushi_spacing_extra"
+        android:paddingStart="@dimen/dimen_12"
+        android:layout_marginTop="@dimen/size_4"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/tvIsdCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sushi_spacing_micro"
+        android:layout_marginBottom="@dimen/size_4"
+        android:text="+91"
+        app:layout_constraintBottom_toBottomOf="@id/ivCountryFlag"
+        app:layout_constraintStart_toEndOf="@id/ivCountryFlag"
+        app:layout_constraintTop_toTopOf="@id/ivCountryFlag" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticIconView
+        android:id="@+id/ivDownArrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sushi_spacing_macro"
+        android:layout_marginTop="@dimen/size_4"
+        android:paddingEnd="@dimen/dimen_12"
+        app:layout_constraintBottom_toBottomOf="@id/tvIsdCode"
+        app:layout_constraintStart_toEndOf="@id/tvIsdCode"
+        app:layout_constraintTop_toTopOf="@id/tvIsdCode" />
+
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/etlPhone"
+        android:layout_width="@dimen/sushi_spacing_femto"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sushi_spacing_macro"
+        android:background="@android:color/transparent"
+        android:paddingEnd="0dp"
+        app:boxBackgroundMode="none"
+        app:boxStrokeWidth="0dp"
+        app:boxStrokeWidthFocused="0dp"
+        app:endIconMode="clear_text"
+        app:errorEnabled="false"
+        app:hintEnabled="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/ivDownArrow"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:drawablePadding="0dp"
+            android:focusable="true"
+            android:hint="Enter phone number"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:padding="@dimen/dimen_12"
+            android:textColorHint="@color/sushi_grey_500"
+            android:textSize="@dimen/sushi_textsize_500"
+            app:textFontWeight="regular" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bottom_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+            android:id="@+id/leftImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:layout_height="@dimen/size50"
+            tools:layout_width="@dimen/size50" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/dimen_16"
+            android:layout_marginEnd="@dimen/dimen_16"
+            app:layout_goneMarginStart="@dimen/sushi_spacing_femto"
+            app:layout_constraintBottom_toBottomOf="@id/leftImage"
+            app:layout_constraintEnd_toStartOf="@id/rightTag"
+            app:layout_constraintStart_toEndOf="@id/leftImage"
+            app:layout_constraintTop_toTopOf="@id/leftImage"
+            tools:text="title title title" />
+
+        <com.zomato.ui.atomiclib.atom.ZTag
+            android:id="@+id/rightTag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/size_8"
+            app:layout_goneMarginEnd="@dimen/sushi_spacing_femto"
+            app:layout_constraintBottom_toBottomOf="@id/leftImage"
+            app:layout_constraintEnd_toStartOf="@id/rightIcon"
+            app:layout_constraintTop_toTopOf="@id/leftImage" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticIconView
+            android:id="@+id/rightIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="@id/leftImage"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/leftImage" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>
+

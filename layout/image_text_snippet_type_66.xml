@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.application.zomato.eduikit.collage.DTCollageLayout
+        android:id="@+id/collageLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+            android:id="@+id/img1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleType="centerCrop" />
+
+        <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+            android:id="@+id/img2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleType="centerCrop" />
+
+        <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+            android:id="@+id/img3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleType="centerCrop" />
+
+        <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+            android:id="@+id/img4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleType="centerCrop" />
+
+    </com.application.zomato.eduikit.collage.DTCollageLayout>
+
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/title"
+        android:layout_width="@dimen/dimen_0"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_12"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/collageLayout" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/subtitle"
+        android:layout_width="@dimen/dimen_0"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title" />
+
+
+    <com.application.zomato.eduikit.base.atoms.stacked.ZStackedImageTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/size_8"
+        app:zstackedimages_image_height="@dimen/size_32"
+        app:zstackimages_max_images="20"
+        app:zstackedimages_image_width="@dimen/size_32"
+        app:zstackedimages_item_spacing="@dimen/sushi_spacing_macro_negative"
+        app:zstackimages_image_stroke_width="@dimen/sushi_spacing_pico"
+        android:layout_marginEnd="@dimen/size_8"
+        android:id="@+id/stackedImgView"
+        app:layout_constraintBottom_toBottomOf="@id/collageLayout"
+        app:layout_constraintEnd_toEndOf="@id/collageLayout"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <View
+        android:id="@+id/left_selected_view"
+        android:visibility="gone"
+        android:background="@color/colorAccent"
+        android:layout_width="@dimen/sushi_spacing_nano"
+        android:layout_height="match_parent"/>
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/title"
+        android:paddingVertical="@dimen/dimen_16"
+        android:layout_marginStart="@dimen/sushi_spacing_page_side"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

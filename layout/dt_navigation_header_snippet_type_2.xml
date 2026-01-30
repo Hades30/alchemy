@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+        android:id="@+id/leftImage"
+        android:layout_width="@dimen/size24"
+        android:layout_height="@dimen/size24"
+        android:layout_marginStart="32dp"
+        app:layout_constraintEnd_toStartOf="@id/title"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        app:layout_constraintHorizontal_chainStyle="packed"
+        android:id="@+id/title"
+        android:includeFontPadding="false"
+        app:layout_constrainedWidth="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sushi_spacing_micro"
+        android:ellipsize="end"
+        android:maxLines="1"
+        app:layout_constraintBottom_toBottomOf="@id/leftImage"
+        app:layout_constraintEnd_toStartOf="@id/rightIcon"
+        app:layout_constraintStart_toEndOf="@id/leftImage"
+        app:layout_constraintTop_toTopOf="@id/leftImage" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticIconView
+        app:layout_constraintHorizontal_chainStyle="packed"
+        android:id="@+id/rightIcon"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:gravity="center"
+        app:layout_constraintStart_toEndOf="@id/title"
+        android:layout_marginEnd="32dp"
+        app:layout_constraintBottom_toBottomOf="@id/title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/title" />
+
+    <View
+        android:id="@+id/separator"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/sushi_spacing_pico"
+        android:layout_marginStart="@dimen/dimen_16"
+        android:layout_marginEnd="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/dimen_16"
+        android:background="@color/sushi_white_8"
+        app:layout_constraintTop_toBottomOf="@id/title" />
+    <Space
+        app:layout_constraintTop_toBottomOf="@id/separator"
+        android:id="@+id/space"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_16"/>
+
+</merge>

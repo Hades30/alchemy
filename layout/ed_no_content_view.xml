@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:background="?android:colorBackground"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:visibility="gone"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <com.application.zomato.eduikit.custom.Loader
+        android:id="@+id/ncv_loader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_16"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <com.zomato.ui.atomiclib.animation.ZLottieAnimationView
+        android:id="@+id/iv_no_content_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintDimensionRatio="1.18"
+        android:layout_marginTop="@dimen/size_50"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/something_went_wrong"
+        app:lottie_fallbackRes="@drawable/something_went_wrong_fallback"
+        android:scaleType="fitCenter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.zomato.ui.atomiclib.atom.ZTextView
+        android:id="@+id/tv_error_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginHorizontal="@dimen/sushi_spacing_extra"
+        android:gravity="center"
+        android:text="@string/something_went_wrong_generic"
+        app:textViewType="BOLD_700"
+        android:lineSpacingExtra="@dimen/sushi_spacing_pico"
+        android:textColor="?attr/color.text.primary"
+        app:layout_constraintTop_toBottomOf="@id/iv_no_content_view"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <com.zomato.ui.atomiclib.atom.ZTextView
+        android:id="@+id/tv_error_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginHorizontal="@dimen/size_40"
+        android:layout_marginTop="@dimen/sushi_spacing_base"
+        android:gravity="center"
+        android:lineSpacingExtra="@dimen/size_4"
+        android:text="@string/try_again_in_sometime"
+        android:textColor="?attr/color.text.tertiary"
+        app:layout_constraintTop_toBottomOf="@id/tv_error_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <com.zomato.ui.atomiclib.atom.ZButton
+        android:id="@+id/tv_try_again"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginHorizontal="@dimen/size_40"
+        app:buttonType="outline"
+        app:buttonDimension="medium"
+        android:paddingHorizontal="@dimen/sushi_spacing_alone"
+        android:paddingVertical="@dimen/sushi_spacing_base"
+        android:layout_marginTop="@dimen/sushi_spacing_alone"
+        android:gravity="center"
+        android:text="@string/data_kit_try_again"
+        app:layout_constraintTop_toBottomOf="@id/tv_error_subtitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <com.application.zomato.eduikit.videoutils.DTVideoRecyclerView
+        android:layout_height="wrap_content"
+        android:layout_width="0dp"
+        android:id="@+id/ncv_recycler_view"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="@dimen/sushi_spacing_alone"
+        app:layout_constraintTop_toBottomOf="@id/tv_try_again"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.0"
+        />
+
+    <FrameLayout
+        android:id="@+id/shimmerContainer"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"/>
+
+    <com.zomato.ui.atomiclib.atom.ZTouchInterceptRecyclerView
+        android:id="@+id/recycler_with_shimmer"
+        android:layout_height="wrap_content"
+        android:layout_width="0dp"
+        android:background="?android:colorBackground"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+
+</merge>
+

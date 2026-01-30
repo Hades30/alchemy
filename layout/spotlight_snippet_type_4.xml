@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+        android:id="@+id/bgImage"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <com.application.zomato.eduikit.mediasnippet.base.BaseMediaItemView
+        android:layout_marginTop="@dimen/dimen_16"
+        android:id="@+id/mediaView"
+        android:layout_width="match_parent"
+        android:layout_marginStart="@dimen/dimen_16"
+        android:layout_marginEnd="@dimen/dimen_16"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.application.zomato.eduikit.spotlightsnippet.type2.containers.DSpotlightBottomContainerType2
+        android:id="@+id/bottom_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_16"
+        app:layout_constraintTop_toBottomOf="@id/mediaView" />
+
+    <Space
+        app:layout_constraintTop_toBottomOf="@id/bottom_container"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_16"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

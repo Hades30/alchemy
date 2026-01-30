@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:parentTag="android.widget.FrameLayout">
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_height="400dp"/>
+
+    <com.application.zomato.eduikit.viewpager.indicator.IndefinitePagerIndicator
+        android:id="@+id/indicator"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="@dimen/sushi_spacing_macro"
+        app:dotColor="@color/sushi_white_40"
+        app:selectedDotColor="?attr/color.base.white"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <com.application.zomato.eduikit.viewpager.indicator.ProgressBarIndicator
+        android:id="@+id/progressIndicator"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/size_30"
+        app:progressWidth="50dp"
+        app:progressHeight="4dp" />
+
+</merge>

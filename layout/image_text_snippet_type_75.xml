@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.application.zomato.eduikit.base.atoms.stacked.ZStackedImageTextView
+        android:layout_width="wrap_content"
+        app:zstackedimages_image_height="@dimen/size_32"
+        app:zstackimages_max_images="20"
+        app:zstackedimages_image_width="@dimen/size_32"
+        app:zstackedimages_item_spacing="@dimen/sushi_spacing_macro_negative"
+        app:zstackimages_image_stroke_width="@dimen/sushi_spacing_pico"
+        android:id="@+id/stackedImgTextView"
+        android:layout_height="wrap_content"/>
+
+</FrameLayout>

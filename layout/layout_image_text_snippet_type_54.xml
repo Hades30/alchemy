@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.application.zomato.eduikit.rotatingview.DTRotatingBgView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rotating_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+        android:id="@+id/top_left_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:adjustViewBounds="true"
+        android:layout_marginStart="@dimen/dimen_18"
+        android:layout_marginTop="@dimen/dimen_18"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sushi_spacing_micro"
+        app:layout_constraintBottom_toBottomOf="@id/top_left_image"
+        app:layout_constraintStart_toEndOf="@id/top_left_image"
+        app:layout_constraintTop_toTopOf="@id/top_left_image" />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/top_container_barrier"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="top_left_image, title" />
+
+    <com.zomato.ui.atomiclib.atom.ZTruncatedTextView
+        android:id="@+id/subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/dimen_18"
+        android:layout_marginTop="@dimen/sushi_spacing_micro"
+        app:layout_constraintTop_toBottomOf="@id/top_container_barrier" />
+
+    <com.application.zomato.eduikit.base.atoms.stacked.ZStackedImageTextView
+        android:id="@+id/bottom_stacked_images"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sushi_spacing_base"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/subtitle"
+        app:layout_constraintVertical_bias="0"
+        android:layout_marginStart="@dimen/dimen_18"
+        android:layout_marginBottom="@dimen/dimen_18"
+        app:zstackedimages_image_height="@dimen/size24"
+        app:zstackedimages_image_width="@dimen/size24"
+        app:zstackedimages_item_spacing="@dimen/sushi_spacing_macro_negative"
+        app:zstackimages_image_stroke_width="@dimen/sushi_spacing_pico"
+        app:zstackimages_max_images="3" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/bottom_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sushi_spacing_mini"
+        app:layout_constraintBottom_toBottomOf="@id/bottom_stacked_images"
+        app:layout_constraintStart_toEndOf="@id/bottom_stacked_images"
+        app:layout_constraintTop_toTopOf="@id/bottom_stacked_images" />
+
+</com.application.zomato.eduikit.rotatingview.DTRotatingBgView>

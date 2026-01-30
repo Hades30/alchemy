@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingHorizontal="@dimen/dimen_20"
+    android:paddingBottom="@dimen/dimen_20">
+
+    <com.zomato.ui.atomiclib.atom.ZTouchInterceptRecyclerView
+        android:id="@+id/left_rv"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/size_180"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingTop="@dimen/size_84"
+        android:paddingBottom="@dimen/size_32"
+        app:layout_constraintEnd_toStartOf="@id/right_rv"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.zomato.ui.atomiclib.atom.ZTouchInterceptRecyclerView
+        android:id="@+id/right_rv"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/size_180"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingTop="@dimen/size_84"
+        android:paddingBottom="@dimen/size_32"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/left_rv"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.zomato.ui.atomiclib.atom.ZButtonWithLoader
+        android:id="@+id/primary_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_20"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/left_rv"
+        tools:visibility="visible" />
+
+    <com.zomato.ui.atomiclib.atom.ZButtonWithLoader
+        android:id="@+id/secondary_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sushi_spacing_extra"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/primary_button"
+        app:layout_goneMarginTop="@dimen/dimen_20"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@+id/left_bottom_gradient"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/size_60"
+        app:layout_constraintBottom_toBottomOf="@id/left_rv"
+        app:layout_constraintEnd_toEndOf="@id/left_rv"
+        app:layout_constraintStart_toStartOf="@id/left_rv" />
+
+    <View
+        android:id="@+id/left_top_gradient"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/size_60"
+        app:layout_constraintEnd_toEndOf="@id/left_rv"
+        app:layout_constraintStart_toStartOf="@id/left_rv"
+        app:layout_constraintTop_toTopOf="@id/left_rv" />
+
+    <View
+        android:id="@+id/right_bottom_gradient"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/size_60"
+        app:layout_constraintBottom_toBottomOf="@id/right_rv"
+        app:layout_constraintEnd_toEndOf="@id/right_rv"
+        app:layout_constraintStart_toStartOf="@id/right_rv" />
+
+    <View
+        android:id="@+id/right_top_gradient"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/size_60"
+        app:layout_constraintEnd_toEndOf="@id/right_rv"
+        app:layout_constraintStart_toStartOf="@id/right_rv"
+        app:layout_constraintTop_toTopOf="@id/right_rv" />
+
+    <View
+        android:id="@+id/left_selected_bg"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/size_60"
+        android:layout_marginHorizontal="@dimen/size_36"
+        app:layout_constraintBottom_toBottomOf="@id/left_rv"
+        app:layout_constraintEnd_toEndOf="@id/left_rv"
+        app:layout_constraintStart_toStartOf="@id/left_rv"
+        app:layout_constraintTop_toTopOf="@id/left_rv" />
+
+    <View
+        android:id="@+id/right_selected_bg"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/size_60"
+        android:layout_marginHorizontal="@dimen/size_36"
+        app:layout_constraintBottom_toBottomOf="@id/right_rv"
+        app:layout_constraintEnd_toEndOf="@id/right_rv"
+        app:layout_constraintStart_toStartOf="@id/right_rv"
+        app:layout_constraintTop_toTopOf="@id/right_rv" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

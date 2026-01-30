@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+        android:id="@+id/top_left_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_height="50dp"
+        tools:layout_width="50dp" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/top_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sushi_spacing_macro"
+        android:ellipsize="end"
+        android:maxLines="1"
+        app:layout_constraintWidth_min="@dimen/sushi_spacing_alone"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintStart_toEndOf="@id/top_left_image"
+        app:layout_constraintEnd_toStartOf="@id/subtitle1"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintTop_toTopOf="@id/top_left_image"
+        app:layout_constraintBottom_toTopOf="@id/subtitle2"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        tools:text="Top Title fsd dfvvsffsd" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/subtitle1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        app:layout_constraintStart_toEndOf="@id/top_title"
+        app:layout_constraintEnd_toStartOf="@id/rating_item"
+        app:layout_constraintTop_toTopOf="@id/top_title"
+        app:layout_constraintBottom_toBottomOf="@id/top_title"
+        android:layout_marginEnd="@dimen/sushi_spacing_base"
+        tools:text="1 week ago" />
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/subtitle2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sushi_spacing_nano"
+        android:layout_marginStart="@dimen/sushi_spacing_macro"
+        app:layout_constraintEnd_toStartOf="@id/rating_item"
+        app:layout_constraintStart_toEndOf="@id/top_left_image"
+        app:layout_constraintTop_toBottomOf="@id/top_title"
+        app:layout_constraintBottom_toBottomOf="@id/top_left_image"
+        android:layout_marginEnd="@dimen/sushi_spacing_base"
+        tools:text="Top subtitle" />
+
+    <com.application.zomato.eduikit.custom.rating.RatingItemView
+        android:id="@+id/rating_item"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@id/top_left_image"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/top_left_image" />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/bottom_barrier"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="top_left_image, top_title, subtitle2, rating_item" />
+
+    <com.zomato.ui.atomiclib.atom.ZTruncatedTextView
+        android:id="@+id/subtitle3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sushi_spacing_base"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bottom_barrier"
+        tools:text="Subtitle 2" />
+
+    <LinearLayout
+        android:id="@+id/image_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sushi_spacing_base"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/subtitle3" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

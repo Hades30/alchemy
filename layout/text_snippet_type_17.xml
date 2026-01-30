@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clipToPadding="false"
+    android:clipChildren="false"
+    android:orientation="vertical">
+
+    <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+        android:id="@+id/title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="title" />
+
+    <FrameLayout
+        android:id="@+id/text_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipToPadding="false"
+        android:clipChildren="false"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/title">
+
+        <LinearLayout
+            android:id="@+id/editTextContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:paddingTop="@dimen/sushi_spacing_micro"
+            android:orientation="horizontal">
+
+            <com.zomato.ui.atomiclib.atom.ZTextView
+                android:id="@+id/prefix_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="?color.text.primary"
+                tools:text="₹ " />
+
+            <com.zomato.android.zcommons.legacyViews.editText.ZTextInputEditText
+                android:id="@+id/text_input_field"
+                style="@style/EdTextInputEditTextStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="0dp"
+                android:background="@null"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:padding="0dp"
+                android:textSize="30sp" />
+
+        </LinearLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/main_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:clipChildren="false">
+
+            <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+                android:id="@+id/main_container_subtitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/dimen_16"
+                android:paddingVertical="@dimen/sushi_spacing_micro"
+                app:layout_constraintBottom_toTopOf="@id/top_barrier"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="title" />
+
+            <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+                android:id="@+id/main_container_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="visible"
+                app:layout_constraintBottom_toTopOf="@id/error_container_1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/main_container_subtitle"
+                tools:text="₹440.00" />
+
+            <com.zomato.ui.atomiclib.atom.ZButton
+                android:id="@+id/right_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/sushi_spacing_macro"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@id/main_container_title"
+                app:layout_constraintStart_toEndOf="@id/main_container_title"
+                app:layout_constraintTop_toTopOf="@id/main_container_title"
+                tools:visibility="visible" />
+
+            <androidx.constraintlayout.widget.Barrier
+                android:id="@+id/top_barrier"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:barrierDirection="top"
+                app:constraint_referenced_ids="main_container_title,right_button" />
+
+            <androidx.constraintlayout.widget.Barrier
+                android:id="@+id/bottom_barrier"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:barrierDirection="bottom"
+                app:constraint_referenced_ids="main_container_title,right_button" />
+
+            <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+                android:id="@+id/error_container_1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/dimen_4"
+                android:paddingVertical="@dimen/size_8"
+                android:textAlignment="center"
+                android:visibility="gone"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/bottom_barrier"
+                tools:text="title"
+                tools:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/bottom_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sushi_spacing_mini"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:orientation="vertical"
+                android:paddingBottom="@dimen/dimen_18"
+                app:layout_constraintTop_toBottomOf="@id/error_container_1">
+
+                <View
+                    android:id="@+id/triangle_view"
+                    android:layout_width="@dimen/sushi_spacing_base"
+                    android:layout_height="@dimen/sushi_spacing_base"
+                    android:layout_gravity="center"
+                    android:background="@color/sushi_color_black"
+                    android:rotation="45"
+                    android:translationY="@dimen/sushi_spacing_macro"
+                    android:visibility="gone"
+                    tools:visibility="visible" />
+
+                <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+                    android:id="@+id/bottom_container_1_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:paddingHorizontal="@dimen/sushi_spacing_macro"
+                    android:paddingVertical="@dimen/sushi_spacing_macro"
+                    tools:background="@color/red_dark_gradient"
+                    tools:text="I have picked up your order" />
+
+                <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+                    android:id="@+id/bottom_container_2_text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingHorizontal="@dimen/sushi_spacing_macro"
+                    android:paddingVertical="@dimen/sushi_spacing_macro"
+                    tools:background="@color/blue_dark_gradient"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    tools:text="I have picked up your order" />
+            </LinearLayout>
+
+            <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+                android:id="@+id/bottom_container_1_image"
+                android:layout_width="@dimen/size_24"
+                android:layout_height="@dimen/size_24"
+                android:layout_marginStart="@dimen/sushi_spacing_macro"
+                app:layout_constraintTop_toTopOf="@id/bottom_container"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <com.zomato.ui.atomiclib.atom.ZRoundedImageView
+                android:id="@+id/bottom_container_2_image"
+                android:layout_width="@dimen/size_24"
+                android:layout_height="@dimen/size_24"
+                android:layout_marginEnd="@dimen/sushi_spacing_macro"
+                app:layout_constraintBottom_toBottomOf="@id/bottom_container"
+                app:layout_constraintEnd_toEndOf="parent"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+
+    <com.application.zomato.eduikit.custom.EdLottieImageView
+        android:id="@+id/bg_lottie"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

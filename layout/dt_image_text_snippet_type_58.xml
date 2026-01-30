@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@id/container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <com.application.zomato.eduikit.viewpager.basegallery.circular.CircularBaseGalleryViewPager
+        android:id="@+id/carousel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        tools:layout_height="400dp" />
+
+    <com.application.zomato.eduikit.mediasnippet.base.BaseMediaItemView
+        android:id="@+id/mediaView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        tools:layout_height="@dimen/size_400" />
+
+        <com.application.zomato.eduikit.custom.toggle.DTToggleImageView
+            android:id="@+id/right_toggle_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="@dimen/sushi_spacing_base"
+            android:layout_marginEnd="@dimen/sushi_spacing_base"/>
+
+    </FrameLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/bottom_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/bottom_container_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/sushi_spacing_base"
+            android:layout_marginTop="@dimen/sushi_spacing_base"
+            app:layout_constraintEnd_toStartOf="@id/rating_view_v2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Caara At Ogaan"
+            tools:visibility="visible" />
+
+        <com.application.zomato.eduikit.custom.rating.ratingItemV2.RatingItemViewV2
+            android:id="@+id/rating_view_v2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/dimen_12"
+            app:layout_constraintTop_toTopOf="@id/bottom_container_title"
+            app:layout_constraintEnd_toEndOf="parent"
+            />
+
+        <com.application.zomato.eduikit.custom.rating.RatingItemView
+            android:id="@+id/rating_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/size_8"
+            app:layout_goneMarginTop="@dimen/sushi_spacing_base"
+            app:layout_constraintStart_toStartOf="@id/bottom_container_title"
+            app:layout_constraintTop_toBottomOf="@id/bottom_container_title"
+            app:layout_constraintEnd_toStartOf="@id/subtitle1"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            android:layout_marginEnd="@dimen/sushi_spacing_macro"
+            tools:visibility="visible" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/subtitle1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/sushi_spacing_base"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/bottom_barrier"
+            app:layout_constraintEnd_toStartOf="@id/rating_view_v2"
+            app:layout_constraintStart_toEndOf="@id/rating_view"
+            app:layout_constraintTop_toBottomOf="@id/bottom_container_title"
+            android:layout_marginTop="@dimen/size_8"
+            app:layout_constraintVertical_bias="0"
+            tools:text="Caara At Ogaan"
+            tools:visibility="visible" />
+
+        <androidx.constraintlayout.widget.Barrier
+            android:id="@+id/bottom_barrier"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:barrierDirection="bottom"
+            app:barrierMargin="@dimen/dimen_12"
+            app:constraint_referenced_ids="rating_view, subtitle1, rating_view_v2" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/subtitle2"
+            android:layout_width="0dp"
+            android:visibility="gone"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/bottom_barrier"
+            app:layout_constraintStart_toStartOf="@id/bottom_container_title"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="@dimen/dimen_12"
+            app:layout_constraintBottom_toTopOf="@id/tags_rail"
+            app:layout_goneMarginBottom="@dimen/sushi_spacing_base"
+            tools:text="Caara At Ogaan"
+            tools:visibility="visible" />
+
+
+        <HorizontalScrollView
+            android:id="@+id/tags_rail"
+            app:layout_constraintVertical_chainStyle="packed"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="true"
+            android:scrollbars="none"
+            android:visibility="gone"
+            android:clipToPadding="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0"
+            android:paddingStart="@dimen/dimen_12"
+            android:paddingEnd="@dimen/dimen_12"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginVertical="@dimen/sushi_spacing_base"
+            app:layout_goneMarginTop="0dp"
+            app:layout_constraintTop_toBottomOf="@id/subtitle2"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintWidth_default="wrap"
+            tools:visibility="visible">
+
+            <LinearLayout
+                android:id="@+id/tags"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                tools:visibility="visible" />
+        </HorizontalScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</LinearLayout>

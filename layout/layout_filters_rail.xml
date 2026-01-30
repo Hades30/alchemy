@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:parentTag="android.widget.FrameLayout">
+
+    <com.zomato.ui.atomiclib.atom.ZTouchInterceptRecyclerView
+        android:id="@+id/rv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal" />
+    
+    <LinearLayout
+        android:id="@+id/shimmerContainer"
+        android:visibility="gone"
+        android:layout_marginStart="@dimen/dimen_16"
+        android:layout_height="match_parent"
+        android:layout_width="wrap_content">
+        
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_width="@dimen/size70"
+            android:layout_height="@dimen/size_30"/>
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_marginStart="@dimen/size_8"
+            android:layout_width="@dimen/size70"
+            android:layout_height="@dimen/size_30"/>
+
+        <com.application.zomato.eduikit.custom.ShimmerView
+            android:layout_marginStart="@dimen/size_8"
+            android:layout_width="@dimen/size70"
+            android:layout_height="@dimen/size_30"/>
+        
+    </LinearLayout>
+</merge>

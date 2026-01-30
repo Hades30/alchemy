@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingTop="@dimen/size_32"
+    android:paddingHorizontal="@dimen/dimen_16"
+    android:layout_height="match_parent">
+
+    <com.zomato.ui.atomiclib.atom.ZIconFontTextView
+        android:id="@+id/leftIcon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:padding="@dimen/size_6"
+        android:text="@string/icon_back"
+        android:textSize="@dimen/sushi_textsize_400"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        app:layout_constraintStart_toStartOf="parent"
+        app:cornerRadius="@dimen/size_8"
+        android:layout_width="@dimen/size_80"
+        android:layout_marginTop="@dimen/size_12"
+        android:id="@+id/leftImgShimmer"
+        android:layout_height="@dimen/size_112"
+        app:layout_constraintTop_toBottomOf="@id/leftIcon"/>
+
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:layout_width="@dimen/size_193"
+        app:cornerRadius="@dimen/dimen_16"
+        android:layout_marginStart="@dimen/size_12"
+        android:id="@+id/shimmer_title"
+        android:layout_height="@dimen/size_28"
+        app:layout_constraintStart_toEndOf="@id/leftImgShimmer"
+        app:layout_constraintTop_toTopOf="@id/leftImgShimmer"/>
+
+    
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:layout_width="@dimen/size_116"
+        android:layout_marginStart="@dimen/size_12"
+        android:layout_marginTop="@dimen/size_8"
+        app:cornerRadius="@dimen/dimen_16"
+        android:layout_height="@dimen/size_21"
+        app:layout_constraintStart_toEndOf="@id/leftImgShimmer"
+        app:layout_constraintTop_toBottomOf="@id/shimmer_title"/>
+    
+    
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:layout_width="match_parent"
+        app:cornerRadius="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/dimen_16"
+        android:id="@+id/shimmer_body_1"
+        android:layout_height="168dp"
+        app:layout_constraintTop_toBottomOf="@id/leftImgShimmer"/>
+
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/dimen_16"
+        android:id="@+id/shimmer_body_2"
+        app:cornerRadius="@dimen/dimen_16"
+        android:layout_height="@dimen/size_68"
+        app:layout_constraintTop_toBottomOf="@id/shimmer_body_1"/>
+
+    
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:layout_width="197dp"
+        app:cornerRadius="@dimen/dimen_16"
+        app:layout_constraintTop_toBottomOf="@id/shimmer_body_2"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="@dimen/size_32"
+        android:layout_height="@dimen/size23"
+        android:id="@+id/shimmer_body_3"/>
+
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:layout_width="match_parent"
+        app:cornerRadius="@dimen/dimen_16"
+        android:layout_height="81dp"
+        android:layout_marginTop="@dimen/dimen_16"
+        app:layout_constraintTop_toBottomOf="@id/shimmer_body_3"
+        android:id="@+id/shimmer_body_4"/>
+
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:layout_width="197dp"
+        app:cornerRadius="@dimen/dimen_16"
+        app:layout_constraintTop_toBottomOf="@id/shimmer_body_4"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="@dimen/size_32"
+        android:layout_height="@dimen/size23"
+        android:id="@+id/shimmer_body_5"/>
+
+
+    <com.application.zomato.eduikit.custom.ShimmerView
+        android:layout_width="match_parent"
+        android:layout_height="127dp"
+        app:cornerRadius="@dimen/dimen_16"
+        android:layout_marginTop="@dimen/dimen_16"
+        app:layout_constraintTop_toBottomOf="@id/shimmer_body_5"
+        android:id="@+id/shimmer_body_6"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

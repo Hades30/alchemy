@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.application.zomato.eduikit.crystalCenterSnippet.type1.EdCenterType1ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scroll_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.application.zomato.eduikit.crystalCenterSnippet.type1.EdCenterType1RootContainer
+        android:id="@+id/main_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/header_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+                android:id="@+id/headerContainerTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="State Title" />
+
+            <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+                android:id="@+id/headerContainerSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/size_8"
+                tools:text="State Title" />
+
+        </LinearLayout>
+
+        <com.application.zomato.eduikit.custom.SingleSnippetLayout
+            android:id="@+id/bottom_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/middle_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout
+            android:id="@+id/left_container_lc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/dimen_12"
+            android:paddingVertical="@dimen/dimen_10">
+
+            <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+                android:id="@+id/left_container_lc_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+                android:id="@+id/left_container_lc_subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/left_container_titles"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <com.zomato.ui.atomiclib.atom.ZVariableCornersImageView
+            android:id="@+id/center_image"
+            android:layout_width="@dimen/size50"
+            android:layout_height="@dimen/size50" />
+
+        <com.zomato.ui.atomiclib.atom.staticviews.StaticTextView
+            android:id="@+id/image_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+
+    </com.application.zomato.eduikit.crystalCenterSnippet.type1.EdCenterType1RootContainer>
+
+</com.application.zomato.eduikit.crystalCenterSnippet.type1.EdCenterType1ScrollView>
